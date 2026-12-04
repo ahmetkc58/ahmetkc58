@@ -1,16 +1,19 @@
-## Hi there 👋
+# Merhaba, ben Ahmet Koç 👋
 
-<!--
-**ahmetkc58/ahmetkc58** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ünlem Bilişim'de yazılım geliştiriciyim. Makine öğrenmesi, görüntü işleme ve LLM tabanlı uygulamalar (RAG, AI ajanları) üzerine çalışıyorum.
 
-Here are some ideas to get you started:
+## Öne çıkan projeler
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [X-Ray Tehlikeli Madde Algılama](https://github.com/ahmetkc58/X-RAY-Tehlikeli-Madde-Algilama): YOLOv8 ile x-ray görüntülerinde gerçek zamanlı tespit ve takip
+- [İlaç Tanıma Sistemi](https://github.com/ahmetkc58/ilac_tanima_sistemi): görme engelliler için Flutter, YOLO11 ve Gemini Vision ile ilaç kutusu tanıma
+- [İşaret Dili Algılama](https://github.com/ahmetkc58/isaret-dili-algilama-projesi): Türk işaret dili parmak alfabesi tanıma (TÜBİTAK 2209-A)
+- [Akıllı Ulaşım](https://github.com/ahmetkc58/teknofest_akilliulasim): SUMO ve ESP32 GPS ile ambulans önceliği simülasyonu (TEKNOFEST)
+- [Divani Ajan](https://github.com/ahmetkc58/Divani_Ajan): kamu evrakları ve resmi yazışma süreçleri için ajan sistemi
+
+## Teknolojiler
+
+Python, TensorFlow, YOLO, FastAPI, Flutter
+
+## İletişim
+
+[Web sitem](https://kocengineer.com/) · [LinkedIn](https://www.linkedin.com/in/ahmet-ko%C3%A7-9a089a25a)
